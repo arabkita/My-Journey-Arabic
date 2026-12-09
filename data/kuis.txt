@@ -1,0 +1,58 @@
+# Satu soal = satu blok, dipisah baris kosong.
+# Baris pertama = soal. "+ " jawaban benar (hanya satu). "- " jawaban salah. "= " penjelasan.
+
+Tanda rafa' asli pada isim mufrad adalah...
++ Dhammah
+- Fathah
+- Kasrah
+- Sukun
+= Rafa' = dhammah, nashab = fathah, jar = kasrah.
+
+Dalam kalimat «جَاءَ الطَّالِبُ», kata «الطَّالِبُ» berkedudukan sebagai...
++ Fa'il
+- Maf'ul bih
+- Khabar
+- Mudhaf ilaih
+= Pelaku setelah fi'il = fa'il, marfu'.
+
+Dalam «كَتَبَ الطَّالِبُ الدَّرْسَ», kata «الدَّرْسَ» adalah...
++ Maf'ul bih (manshub)
+- Fa'il (marfu')
+- Majrur
+- Mubtada'
+= Objek dari fi'il = maf'ul bih, manshub dengan fathah.
+
+Tiga pembagian kalimah dalam nahwu adalah...
++ Isim, fi'il, huruf
+- Mubtada', khabar, fa'il
+- Madhi, mudhari', amar
+- Marfu', manshub, majrur
+= Kalimah: isim, fi'il, dan huruf.
+
+Mudhari' dari «كَتَبَ» adalah...
++ يَكْتُبُ
+- اُكْتُبْ
+- كَاتِبٌ
+- مَكْتُوبٌ
+= اُكْتُبْ = amar, كَاتِبٌ = isim fa'il, مَكْتُوبٌ = isim maf'ul.
+
+Dalam «إِنَّ الْعِلْمَ نُورٌ», kata «الْعِلْمَ» adalah...
++ Isim inna (manshub)
+- Khabar inna (marfu')
+- Mubtada' (marfu')
+- Fa'il
+= Inna menashabkan mubtada' (isimnya) dan merafa'kan khabar.
+
+Isim setelah huruf jar seperti «مِنْ» berharakat...
++ Kasrah (majrur)
+- Dhammah (marfu')
+- Fathah (manshub)
+- Sukun (majzum)
+= Huruf jar menjarkan isim sesudahnya.
+
+Mubtada' dalam «الْبَيْتُ كَبِيرٌ» adalah...
++ الْبَيْتُ
+- كَبِيرٌ
+- Keduanya
+- Tidak ada
+= Mubtada' = pokok kalimat nominal, khabar = «كَبِيرٌ».

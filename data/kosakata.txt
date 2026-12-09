@@ -1,0 +1,22 @@
+# Satu kata per baris:  arab = arti = kategori (kategori boleh dikosongkan)
+# Baris yang diawali tanda # diabaikan.
+كِتَابٌ = buku = benda
+قَلَمٌ = pena = benda
+بَابٌ = pintu = benda
+بَيْتٌ = rumah = tempat
+مَدْرَسَةٌ = sekolah = tempat
+مَسْجِدٌ = masjid = tempat
+مُعَلِّمٌ = guru = orang
+طَالِبٌ = pelajar = orang
+صَدِيقٌ = teman = orang
+مَاءٌ = air = benda
+طَعَامٌ = makanan = benda
+يَوْمٌ = hari = waktu
+لَيْلٌ = malam = waktu
+شَمْسٌ = matahari = alam
+قَمَرٌ = bulan = alam
+عِلْمٌ = ilmu = abstrak
+كَبِيرٌ = besar = sifat
+صَغِيرٌ = kecil = sifat
+جَدِيدٌ = baru = sifat
+سَيَّارَةٌ = mobil = benda
