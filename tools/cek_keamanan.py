@@ -37,6 +37,8 @@ for p in sorted(ROOT.rglob("*")):
                 bad(p, "skrip inline ditemukan (CSP akan memblokirnya)")
             elif re.search(r'src=["\']?(https?:)?//', tag):
                 bad(p, "skrip dari domain luar: " + tag)
+        if re.search(r"<style\b|\sstyle\s*=", low):
+            bad(p, "gaya inline (style) ditemukan; pindahkan ke css/style.css")
         if re.search(r"<(iframe|object|embed|form)\b", low):
             bad(p, "iframe/object/embed/form tidak diizinkan")
         if re.search(r"\son[a-z]+\s*=", low):

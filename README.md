@@ -18,6 +18,12 @@ Setelah situs ada di GitHub, folder berikut cukup diisi lewat tombol **Add file 
 
 Setiap kali ada perubahan di folder-folder itu, GitHub Actions (`.github/workflows/bangun.yml`) otomatis membangun halaman, menjalankan pemeriksa keamanan, lalu menyimpan hasilnya. Bila pemeriksa gagal, hasil tidak disimpan. Tunggu 1-3 menit, lalu segarkan situs. Status bisa dilihat di tab **Actions**.
 
+## Tema untuk semua fitur
+- **Kosakata:** kolom ketiga di `data/kosakata.txt` (`arab = arti = tema`).
+- **Kuis:** baris `@ Nama Tema` di dalam soal, atau blok berisi satu baris `@ Nama Tema` sebagai tema bawaan soal sesudahnya.
+- **Catatan dan PDF:** nama **subfolder** = tema, misalnya `catatan/Nahwu/bab-1.txt` dan `pdf/Sharaf/tashrif.pdf`.
+- Halaman **Tema** merangkum semuanya per tema. Garis bawah/tanda hubung pada nama folder tampil sebagai spasi.
+
 ## Cara lokal (opsional, butuh Python)
 1. Catatan: buat file `.txt` di folder `catatan/` (UTF-8). Baris pertama = judul. Format:
    `## Judul bagian`, `### Sub judul`, `- poin`, `> kotak penting`, `**tebal**`.

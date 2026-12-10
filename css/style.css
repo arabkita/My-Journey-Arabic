@@ -28,3 +28,8 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid var(-
 .opt.ok{background:#1f6b4f;color:#fff}.opt.bad{background:#a33;color:#fff}
 .small{color:var(--mut);font-size:.9rem}
 footer{border-top:1px solid var(--line);padding:1.2rem;text-align:center;color:var(--mut);font-size:.9rem}
+.chips{display:flex;flex-wrap:wrap;gap:.2rem;margin:.8rem 0}
+button[aria-pressed=true]{background:var(--acc);color:#fff}
+@media (prefers-color-scheme:dark){button[aria-pressed=true]{color:#0d1511}}
+select{font:inherit;padding:.4rem .6rem;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg)}
+.card h2{margin-top:0;border-bottom:0}
