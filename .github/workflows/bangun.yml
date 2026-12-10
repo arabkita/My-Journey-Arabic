@@ -1,0 +1,30 @@
+name: Bangun situs otomatis
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "catatan/**"
+      - "pdf/**"
+      - "data/**"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  bangun:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Bangun halaman
+        run: python3 -I tools/bangun.py
+      - name: Periksa keamanan (gagal = tidak diterbitkan)
+        run: python3 -I tools/cek_keamanan.py
+      - name: Simpan hasil
+        run: |
+          git config user.name "bangun-otomatis"
+          git config user.email "bangun-otomatis@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "Bangun ulang halaman otomatis"
+          git push
