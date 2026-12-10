@@ -4,107 +4,107 @@ window.ARSIP = {
   {
    "ar": "كِتَابٌ",
    "id": "buku",
-   "cat": "benda"
+   "cat": "Benda"
   },
   {
    "ar": "قَلَمٌ",
    "id": "pena",
-   "cat": "benda"
+   "cat": "Benda"
   },
   {
    "ar": "بَابٌ",
    "id": "pintu",
-   "cat": "benda"
+   "cat": "Benda"
   },
   {
    "ar": "بَيْتٌ",
    "id": "rumah",
-   "cat": "tempat"
+   "cat": "Tempat"
   },
   {
    "ar": "مَدْرَسَةٌ",
    "id": "sekolah",
-   "cat": "tempat"
+   "cat": "Tempat"
   },
   {
    "ar": "مَسْجِدٌ",
    "id": "masjid",
-   "cat": "tempat"
+   "cat": "Tempat"
   },
   {
    "ar": "مُعَلِّمٌ",
    "id": "guru",
-   "cat": "orang"
+   "cat": "Orang"
   },
   {
    "ar": "طَالِبٌ",
    "id": "pelajar",
-   "cat": "orang"
+   "cat": "Orang"
   },
   {
    "ar": "صَدِيقٌ",
    "id": "teman",
-   "cat": "orang"
+   "cat": "Orang"
   },
   {
    "ar": "مَاءٌ",
    "id": "air",
-   "cat": "benda"
+   "cat": "Benda"
   },
   {
    "ar": "طَعَامٌ",
    "id": "makanan",
-   "cat": "benda"
+   "cat": "Benda"
   },
   {
    "ar": "يَوْمٌ",
    "id": "hari",
-   "cat": "waktu"
+   "cat": "Waktu"
   },
   {
    "ar": "لَيْلٌ",
    "id": "malam",
-   "cat": "waktu"
+   "cat": "Waktu"
   },
   {
    "ar": "شَمْسٌ",
    "id": "matahari",
-   "cat": "alam"
+   "cat": "Alam"
   },
   {
    "ar": "قَمَرٌ",
    "id": "bulan",
-   "cat": "alam"
+   "cat": "Alam"
   },
   {
    "ar": "عِلْمٌ",
    "id": "ilmu",
-   "cat": "abstrak"
+   "cat": "Abstrak"
   },
   {
    "ar": "كَبِيرٌ",
    "id": "besar",
-   "cat": "sifat"
+   "cat": "Sifat"
   },
   {
    "ar": "صَغِيرٌ",
    "id": "kecil",
-   "cat": "sifat"
+   "cat": "Sifat"
   },
   {
    "ar": "جَدِيدٌ",
    "id": "baru",
-   "cat": "sifat"
+   "cat": "Sifat"
   },
   {
    "ar": "سَيَّارَةٌ",
    "id": "mobil",
-   "cat": "benda"
+   "cat": "Benda"
   },
   {
    "ar": "مَكْتَبَةٌ",
    "id": "perpustakaan",
-   "cat": "tempat"
+   "cat": "Tempat"
   }
  ],
  "quiz": [
@@ -117,7 +117,8 @@ window.ARSIP = {
     "Sukun"
    ],
    "a": 0,
-   "e": "Rafa' = dhammah, nashab = fathah, jar = kasrah."
+   "e": "Rafa' = dhammah, nashab = fathah, jar = kasrah.",
+   "t": "Umum"
   },
   {
    "q": "Dalam kalimat «جَاءَ الطَّالِبُ», kata «الطَّالِبُ» berkedudukan sebagai...",
@@ -128,7 +129,8 @@ window.ARSIP = {
     "Mudhaf ilaih"
    ],
    "a": 0,
-   "e": "Pelaku setelah fi'il = fa'il, marfu'."
+   "e": "Pelaku setelah fi'il = fa'il, marfu'.",
+   "t": "Umum"
   },
   {
    "q": "Dalam «كَتَبَ الطَّالِبُ الدَّرْسَ», kata «الدَّرْسَ» adalah...",
@@ -139,7 +141,8 @@ window.ARSIP = {
     "Mubtada'"
    ],
    "a": 0,
-   "e": "Objek dari fi'il = maf'ul bih, manshub dengan fathah."
+   "e": "Objek dari fi'il = maf'ul bih, manshub dengan fathah.",
+   "t": "Umum"
   },
   {
    "q": "Tiga pembagian kalimah dalam nahwu adalah...",
@@ -150,7 +153,8 @@ window.ARSIP = {
     "Marfu', manshub, majrur"
    ],
    "a": 0,
-   "e": "Kalimah: isim, fi'il, dan huruf."
+   "e": "Kalimah: isim, fi'il, dan huruf.",
+   "t": "Umum"
   },
   {
    "q": "Mudhari' dari «كَتَبَ» adalah...",
@@ -161,7 +165,8 @@ window.ARSIP = {
     "مَكْتُوبٌ"
    ],
    "a": 0,
-   "e": "اُكْتُبْ = amar, كَاتِبٌ = isim fa'il, مَكْتُوبٌ = isim maf'ul."
+   "e": "اُكْتُبْ = amar, كَاتِبٌ = isim fa'il, مَكْتُوبٌ = isim maf'ul.",
+   "t": "Umum"
   },
   {
    "q": "Dalam «إِنَّ الْعِلْمَ نُورٌ», kata «الْعِلْمَ» adalah...",
@@ -172,7 +177,8 @@ window.ARSIP = {
     "Fa'il"
    ],
    "a": 0,
-   "e": "Inna menashabkan mubtada' (isimnya) dan merafa'kan khabar."
+   "e": "Inna menashabkan mubtada' (isimnya) dan merafa'kan khabar.",
+   "t": "Umum"
   },
   {
    "q": "Isim setelah huruf jar seperti «مِنْ» berharakat...",
@@ -183,7 +189,8 @@ window.ARSIP = {
     "Sukun (majzum)"
    ],
    "a": 0,
-   "e": "Huruf jar menjarkan isim sesudahnya."
+   "e": "Huruf jar menjarkan isim sesudahnya.",
+   "t": "Umum"
   },
   {
    "q": "Mubtada' dalam «الْبَيْتُ كَبِيرٌ» adalah...",
@@ -194,7 +201,8 @@ window.ARSIP = {
     "Tidak ada"
    ],
    "a": 0,
-   "e": "Mubtada' = pokok kalimat nominal, khabar = «كَبِيرٌ»."
+   "e": "Mubtada' = pokok kalimat nominal, khabar = «كَبِيرٌ».",
+   "t": "Umum"
   }
  ]
 };
