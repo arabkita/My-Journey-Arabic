@@ -20,3 +20,4 @@
 صَغِيرٌ = kecil = sifat
 جَدِيدٌ = baru = sifat
 سَيَّارَةٌ = mobil = benda
+مَكْتَبَةٌ = perpustakaan = tempat
