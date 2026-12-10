@@ -100,6 +100,11 @@ window.ARSIP = {
    "ar": "سَيَّارَةٌ",
    "id": "mobil",
    "cat": "benda"
+  },
+  {
+   "ar": "مَكْتَبَةٌ",
+   "id": "perpustakaan",
+   "cat": "tempat"
   }
  ],
  "quiz": [
